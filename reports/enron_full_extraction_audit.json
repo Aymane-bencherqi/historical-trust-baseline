@@ -1,0 +1,30 @@
+{
+  "statistics": {
+    "archive_files": 517401,
+    "parsed_messages": 517401,
+    "date_status_parsed": 517401,
+    "missing_to": 21866,
+    "missing_sender": 2,
+    "duplicate_message_ids": 0
+  },
+  "year_distribution": {
+    "1980": 522,
+    "1986": 2,
+    "1997": 437,
+    "1998": 177,
+    "1999": 11144,
+    "2000": 196100,
+    "2001": 272964,
+    "2002": 35974,
+    "2004": 70,
+    "2005": 1,
+    "2007": 1,
+    "2012": 2,
+    "2020": 2,
+    "2024": 1,
+    "2043": 1,
+    "2044": 3
+  },
+  "unique_message_ids": 517401,
+  "sample_errors": []
+}
