@@ -1,0 +1,8 @@
+{
+    "total_messages": 517401,
+    "unique_event_fingerprints": 254056,
+    "duplicate_groups": 131718,
+    "messages_in_duplicate_groups": 395063,
+    "excess_duplicate_records": 263345,
+    "cross_mailbox_duplicate_groups": 16052
+}
